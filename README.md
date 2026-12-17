@@ -1,6 +1,6 @@
 # Diabetes Risk Factor Analysis
 
-A beginner data science project exploring the **Pima Indians Diabetes Dataset** — a public dataset of 768 patients — to identify which health measurements are most associated with a diabetes diagnosis.
+A data science project exploring the **Pima Indians Diabetes Dataset** — a public dataset of 768 patients — to identify which health measurements are most associated with a diabetes diagnosis.
 
 ## What this project does
 - Loads and cleans the dataset (fixes a common real-world issue: missing values recorded as `0`)
